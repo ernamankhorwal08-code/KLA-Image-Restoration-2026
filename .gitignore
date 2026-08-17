@@ -1,0 +1,21 @@
+# Python cache & virtual environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.vscode/
+
+# Local datasets (do NOT commit thousands of .npy files)
+data/
+Test_NoisyLR/
+*.npy
+
+# Temporary output directories
+results/test_run/
+results/test_predictions/
+
+# OS metadata
+.DS_Store
+__MACOSX/
+Thumbs.db

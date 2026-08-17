@@ -1,0 +1,34 @@
+# Data
+train_lr_dir: "C:/tata semicon/train/train/NoisyLR"
+train_gt_dir: "C:/tata semicon/train/train/GT"
+val_lr_dir: "C:/tata semicon/val/NoisyLR"
+val_gt_dir: "C:/tata semicon/val/GT"
+patch_size: 128
+scale: 2
+patch_size: 128
+scale: 2
+
+# Model (NAFNet Architecture)
+in_channels: 1
+out_channels: 1
+width: 32
+enc_blk_nums: [2, 2, 4, 8]
+middle_blk_num: 8
+dec_blk_nums: [2, 2, 2, 2]
+
+# Training
+epochs: 100
+batch_size: 16
+num_workers: 4
+lr: 0.001
+min_lr: 0.000001
+weight_decay: 0.0001
+
+# Loss Weights
+w_charbonnier: 1.0
+w_ssim: 0.3
+w_edge: 0.1
+w_lpips: 0.05
+
+# Checkpoint
+save_dir: "weights"
